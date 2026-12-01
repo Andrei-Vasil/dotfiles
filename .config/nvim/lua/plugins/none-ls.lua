@@ -32,6 +32,11 @@ return {
       })
 
       vim.keymap.set("n", "<leader>cf", vim.lsp.buf.format, {})
+
+      vim.api.nvim_create_autocmd("BufWritePre", {
+        pattern = { "*.md" },
+        callback = function() vim.lsp.buf.format({ async = false }) end,
+      })
     end,
   },
   {
