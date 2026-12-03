@@ -32,6 +32,7 @@ vim.cmd("nnoremap <C-Down> <C-w>+")
 -- Quickfix options
 vim.keymap.set("n", "<M-j>", "<cmd>cnext<CR>")
 vim.keymap.set("n", "<M-k>", "<cmd>cprev<CR>")
+vim.cmd.packadd("cfilter") -- grepping file names
 
 -- Oil.nvim
 vim.keymap.set("n", "-", "<cmd>Oil<CR>")
